@@ -1,6 +1,6 @@
 {
  "meta": {
-  "ultimaRevision": "2026-12-07T20:47:26Z",
+  "ultimaRevision": "2026-12-08T11:51:07Z",
   "ignoradas": [
    "bases-concurse-de-presentacions",
    "ninots-indultats-infantils",
@@ -47,7 +47,18 @@
    "creaciones-aurora-rep-julia-i-la-seua-cort-dhonor",
    "les-falleres-majors-de-valencia-visiten-les-corts-valencianes-2",
    "lassemblea-aprova-la-classificacio-definitiva-de-les-falles-2027",
-   "ultima-jornada-del-xli-concurs-de-playbacks-abans-de-les-finals"
+   "ultima-jornada-del-xli-concurs-de-playbacks-abans-de-les-finals",
+   "quarta-jornada-de-la-xxix-edicio-de-balls-al-carrer",
+   "concurs-de-declamacio",
+   "bases-del-concurs-daudiovisuals",
+   "premis-del-lii-concurs-de-betlems-de-jcf",
+   "xxxxxxxxx-guanya-la-final-de-grup-a-de-playbacks-infantils",
+   "la-pluja-no-frena-lanimacio-fallera-a-la-marato-de-valencia",
+   "la-falla-francisco-climent-guanya-la-final-de-grup-b-de-playbacks-infantils",
+   "teatre-faller-cadis-els-centelles-presenta-bresol",
+   "beatriz-i-la-seua-cort-dhonor-disfruten-de-nou-del-teatre-faller",
+   "tercera-jornada-de-la-xxix-edicio-de-balls-al-carrer",
+   "segona-jornada-de-la-xxix-edicio-de-balls-al-carrer"
   ]
  },
  "obras": [
@@ -1983,6 +1994,1436 @@
    "asistentes": 83,
    "publicado": "2026-11-03",
    "url": "https://fallas.com/va/teatre-faller-cadis-denia-presenta-lentusiasme/"
+  },
+  {
+   "id": "teatre-faller-doctor-oloriz-arquebisbe-fabian-i-fuero-presenta-mon-pare",
+   "comision": "Doctor Olóriz-Arquebisbe Fabián i Fuero",
+   "categoria": "Primera",
+   "fecha": "2026-12-03",
+   "hora": "21:30",
+   "obra": "Mon pare",
+   "inedita": false,
+   "autor": "Florian Zeller",
+   "direccion": "Gaspar Zamora Albarracín",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Vicent Jose Maria Bordanova Bermell",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Elena Amparo Millán Padilla",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marta Sofia Baixauli Pascual",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Nora/Lola Candela Palanca Chacón",
+     "n": false
+    }
+   ],
+   "actores": 4,
+   "novells": 1,
+   "duracion": 61,
+   "asistentes": 72,
+   "publicado": "2026-12-04",
+   "url": "https://www.fallas.com/va/teatre-faller-doctor-oloriz-arquebisbe-fabian-i-fuero-presenta-mon-pare/"
+  },
+  {
+   "id": "teatre-faller-mestre-bellver-maria-ribera-presenta-bar-manola-ii",
+   "comision": "Mestre Bellver-Marià Ribera",
+   "categoria": "Primera",
+   "fecha": "2026-12-01",
+   "hora": "21:30",
+   "obra": "Bar manola ii",
+   "inedita": true,
+   "autor": "Beatriz Ábalos Martínez i Eva Calatayud Martínez",
+   "direccion": "Beatriz Ábalos Martínez i Eva Calatayud Martínez",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Manola Esther Gascó Coles",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Conchita Sales Alicia Martí García",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Blanca Juana Sánchez Diaz",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Paca Maria Elena Ramírez Estebas",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Lluïsa Eva Calatayud Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Tamara Beatriz Ábalos Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "La Vanne Maria Tamurejo Ramírez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "La Jenny Ylenia Àvila Beltrán",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Leticia Arianna Flores Aparicio",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Carlos Roberto Monedero Patiño",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Jesus Marcos Mascarell Giménez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Faunia Begoña Ábalos Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Vicent Christian Rabadán Ayuste",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Petra Patricia Castelló Sanjuán",
+     "n": false
+    }
+   ],
+   "actores": 14,
+   "novells": 1,
+   "duracion": 99,
+   "asistentes": 190,
+   "publicado": "2026-12-02",
+   "url": "https://www.fallas.com/va/teatre-faller-mestre-bellver-maria-ribera-presenta-bar-manola-ii/"
+  },
+  {
+   "id": "teatre-faller-nord-doctor-zamenhoff-presenta-retrat-de-familia",
+   "comision": "Nord-Doctor Zamenhoff",
+   "categoria": "Primera",
+   "fecha": "2026-12-01",
+   "hora": "21:30",
+   "obra": "Retrat de família",
+   "inedita": true,
+   "autor": "Grup de Teatre El Clavell",
+   "direccion": "Lucien Robert",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Sr. Lluís, Pepe, Sr. Ramón. Jorge Antonio Llatas Carinyena",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marc, Sra. Pilar, Ferran I Carmela Irene Còrdova Mochales",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Soldat To, Jacinto, Mª Dolores Johnson Sastre",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Sra. Mercè, Amàlia, Joanet, Sagrari Llatas Cariñena",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Neleta, Margarida, Consol, Paula Gascón Llatas",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marieta, Consol, Maria, Veïna, Maria Sanmartín Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Soldat Nelo, Pepet, Xavi, Francisco Martínez Rocamora",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Anna, Carme, Neus, Claudia, Ana Llatas Fernández",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Núria, Dolors, Angelines, Ana Maria Johnson Sastre",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Germana D’amàlia, Rosa, Amparo Sanz Fayos",
+     "n": true
+    }
+   ],
+   "actores": 10,
+   "novells": 1,
+   "duracion": 80,
+   "asistentes": 71,
+   "publicado": "2026-12-02",
+   "url": "https://www.fallas.com/va/teatre-faller-nord-doctor-zamenhoff-presenta-retrat-de-familia/"
+  },
+  {
+   "id": "teatre-faller-duc-de-gaeta-la-pobla-de-farnals-presenta-karma",
+   "comision": "Duc de Gaeta-La Pobla de Farnals",
+   "categoria": "Primera",
+   "fecha": "2026-11-30",
+   "hora": "21:30",
+   "obra": "Karma",
+   "inedita": false,
+   "autor": "Xavi Morató",
+   "direccion": "Hernán Mir Serrano i Paqui Olba Torrent",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Ella Andrea Mir Olba",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "El Javier García Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Helena Victoria Minguez Del Olmo",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Simó Marcos Soriano Vidal",
+     "n": false
+    }
+   ],
+   "actores": 4,
+   "novells": 0,
+   "duracion": 85,
+   "asistentes": 66,
+   "publicado": "2026-12-01",
+   "url": "https://www.fallas.com/va/teatre-faller-duc-de-gaeta-la-pobla-de-farnals-presenta-karma/"
+  },
+  {
+   "id": "teatre-faller-infantil-arquebisbe-olaechea-sant-marcel%c2%b7li-presenta-ring-ring-crack",
+   "comision": "Arquebisbe Olaechea-Sant Marcel·lí",
+   "categoria": "Infantil",
+   "fecha": "2026-11-28",
+   "hora": "10:30",
+   "obra": "Ring, ring… crack!",
+   "inedita": true,
+   "autor": "Kike Navarro Atienza",
+   "direccion": "Kike Navarro Atienza",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Elia Elia Bochons Gómez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Noa Noa Macías Castelló",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marc Marc Domínguez Vinat",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Lucas Lucas Mondaray Marín",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Gracia Gracia Gil Torras ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Leyre Leyre Mondaray Marín",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Valery Valeria Alcántara Climent",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Valeria Valeria Martínez Soriano",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Laia Laia Domínguez Vinat",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Daniella Daniella Martínez Soriano ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Vega G. Vega González Alonso",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Vega B. Vega Bochons Gómez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Emma Emma Ramírez Regatero",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Raul Raúl Muñoz Fito",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Alejandra Alejandra Barber Martínez",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Luna Luna Munera Cuesta",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Fer María Fernanda Rodríguez González",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Ale Alejandra Sabine Rodríguez González",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Valerieta Valeria Casanova Zaragozá",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Zaira Zaira Ogaz",
+     "n": true
+    }
+   ],
+   "actores": 20,
+   "novells": 8,
+   "duracion": 52,
+   "asistentes": 180,
+   "publicado": "2026-11-28",
+   "url": "https://www.fallas.com/va/teatre-faller-infantil-arquebisbe-olaechea-sant-marcel%c2%b7li-presenta-ring-ring-crack/"
+  },
+  {
+   "id": "teatre-faller-fra-j-rodriguez-pintor-cortina-presenta-la-gabia-dels-folls",
+   "comision": "Fra J. Rodríguez-Pintor Cortina",
+   "categoria": "Primera",
+   "fecha": "2026-11-25",
+   "hora": "21:30",
+   "obra": "La gàbia dels folls",
+   "inedita": false,
+   "autor": "Jean Poiret",
+   "direccion": "Jose Saiz Martín",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Cèsar Francisco Javier Alcañiz Muria",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Josean David Armiñana Parra",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Ferni Jonathan Nuñez Holgado",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Albin Alfredo Ferrando Domínguez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Ana Marta Pérez Seguí",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Maria Maria José Bauset Peris",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Sr. Botella Jose Vicente Lleó Quesada",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Donya Pura Amparo Nieves Medina Ferreira",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "François Juan Parra Albert",
+     "n": false
+    }
+   ],
+   "actores": 9,
+   "novells": 0,
+   "duracion": 109,
+   "asistentes": 211,
+   "publicado": "2026-11-26",
+   "url": "https://www.fallas.com/va/teatre-faller-fra-j-rodriguez-pintor-cortina-presenta-la-gabia-dels-folls/"
+  },
+  {
+   "id": "teatre-faller-av-regne-de-valencia-duc-de-calabria-presenta-lherencia-de-tia-agatha",
+   "comision": "Av Regne de València-Duc de Calàbria",
+   "categoria": "Segona",
+   "fecha": "2026-11-25",
+   "hora": "21:30",
+   "obra": "L’herència de tia agatha",
+   "inedita": true,
+   "autor": "Javier Donat Sendra",
+   "direccion": "Salvador Ferriol Morales-Alcayde",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Tom Harrington Javier Donat Sendra",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Emma Harrington Laura Ballester Mas",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Reginald Pablo Cases Villanueva",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Lady Agatha Isabel Pla Baixauli",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Henry Lampard Rafael Hèrcules Ferraro",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Wilfred Javier Mínguez Roca",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Algernon Pablo Cases Villanueva",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Sally Sullivan Llúcia Postigo Diumenge",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Agnes Pemberley Irene Cases Villanueva",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "La Berni Pedro M. Navarro Sanmartin",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Alistair Pablo Cases Villanueva",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Barry Gonzalo Vidal Tárraga",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Horatio Pablo Cases Villanueva",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Larry Gonzalo Vidal Tárraga",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Remix Rafael Hèrcules Ferraro",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Wendy Beatriz Rodrigue Cotaina",
+     "n": false
+    }
+   ],
+   "actores": 16,
+   "novells": 2,
+   "duracion": 123,
+   "asistentes": 120,
+   "publicado": "2026-11-26",
+   "url": "https://www.fallas.com/va/teatre-faller-av-regne-de-valencia-duc-de-calabria-presenta-lherencia-de-tia-agatha/"
+  },
+  {
+   "id": "teatre-faller-arquebisbe-olaechea-sant-marcel%c2%b7li-presenta-la-dama-despres-de-calderon",
+   "comision": "Arquebisbe Olaechea-Sant Marcel·lí",
+   "categoria": "Segona",
+   "fecha": "2026-11-24",
+   "hora": "21:30",
+   "obra": "La dama després de calderó",
+   "inedita": true,
+   "autor": "Kike Navarro Atienza",
+   "direccion": "Kike Navarro Atienza i Silvia Atienza Mora",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Rosaura Aranzazu Muñoz Vega",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Xic Cristian Romero Sanchez",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Manuel Aarón Macías Martín",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Cosme Gorka Pascual Vinat",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Ángela María Dolores Racó Gavarrell",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Isabel Rocío Muñoz Fito",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Rodrigo David González Alonso",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Don Luis Andrés José Rincón Guimerà",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Juan Adrián Guillem Anglés",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Beatriz Olga Monteagudo Ferreras",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Clara Sofia Artal Palop",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Teodor José Aleixandre Barberán",
+     "n": false
+    }
+   ],
+   "actores": 12,
+   "novells": 2,
+   "duracion": 78,
+   "asistentes": 170,
+   "publicado": "2026-11-25",
+   "url": "https://www.fallas.com/va/teatre-faller-arquebisbe-olaechea-sant-marcel%c2%b7li-presenta-la-dama-despres-de-calderon/"
+  },
+  {
+   "id": "teatre-faller-ruben-dario-fra-lluis-colomer-presenta-mammon",
+   "comision": "Rubén Darío-Fra Lluís Colomer",
+   "categoria": "Primera",
+   "fecha": "2026-11-23",
+   "hora": "21:30",
+   "obra": "Mammón",
+   "inedita": false,
+   "autor": "Nao Albert i Marcel Borràs",
+   "direccion": "Vicente Ausina Soler",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Claudia Claudia Ausina Soler",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dylan Lola Soler Piqueres",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Quique Enrique González De Manuel",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Miguel Miguel Ángel León Ferrer",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Pablo Pablo Iurillo Monllor",
+     "n": true
+    }
+   ],
+   "actores": 5,
+   "novells": 1,
+   "duracion": 93,
+   "asistentes": 155,
+   "publicado": "2026-11-24",
+   "url": "https://www.fallas.com/va/teatre-faller-ruben-dario-fra-lluis-colomer-presenta-mammon/"
+  },
+  {
+   "id": "teatre-faller-placa-doctor-collado-presenta-il-divino-castrato",
+   "comision": "Plaça Doctor Collado",
+   "categoria": "Segona",
+   "fecha": "2026-11-23",
+   "hora": "21:30",
+   "obra": "Il divino castrato",
+   "inedita": true,
+   "autor": "Jose Vicente Marco Ramírez",
+   "direccion": "Jose Vicente Marco Ramírez",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Rufina Sandra Borja Estevan",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Ginés Joan Blanco Paz",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Evaristo De Valcárcer Carlos Borja Estevan",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Donya Leonor Marina Fagoaga Benedito",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Luzia / Farnelli Marta Sanfélix Meri",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Isabel De Farnesio María Del Carmen Gimeno Olmo",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dr. Basili de Quintana Juan José Ferrer López",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Cardenal Sr. Anselmo José Manuel Ferrando Barberá",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Nicasia Sofia Regidor Porcar",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Rita Gema Girardi Rosende",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Lola Sofia Guillem Gamborino",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Càndida Pilar Vicent Blesa",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dominga Hortensia Santiago Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Bianca Di Farnese Irene Regidor Porcar",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Donya Constança Rosa Maria Grau Lucena",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Donya Elvira Esmeria Paula Fagoaga Benedito",
+     "n": false
+    }
+   ],
+   "actores": 16,
+   "novells": 1,
+   "duracion": 80,
+   "asistentes": 360,
+   "publicado": "2026-11-24",
+   "url": "https://www.fallas.com/va/teatre-faller-placa-doctor-collado-presenta-il-divino-castrato/"
+  },
+  {
+   "id": "teatre-faller-infantil-actor-mora-av-constitucio-presenta-una-nit-sota-les-estreles",
+   "comision": "Actor Mora-Av Constitució",
+   "categoria": "Infantil",
+   "fecha": "2026-11-22",
+   "hora": "10:30",
+   "obra": "Una nit baix les estrells",
+   "inedita": true,
+   "autor": "Francisco Sarro Oltra",
+   "direccion": "Rubén Gómez Garcia",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Lia Lía Gómez Navarro",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Bernat Bernat Manuel Hidalgo Martínez ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Aitana Aitana Almecija Berga ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Eliot Eliot Picazo Godín ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Oliver Oliver Moliner Vegas",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Guillem Guillem Moliner Vegas ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Carmen Carmen Blat Torres ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Pepe Jose Blat Torres ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Blanca Blanca Gil Torrent ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Victor Víctor Ribes Martí",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marcs Marcs Ribes Martí ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Anna Anna Llorens García",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Allegra Allegra Bernabéu Del Olmo ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Pau Pau Contelles Cervera",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Fran Francisco Contelles Cervera ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Allegra Allegra Sáez Martínez ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Valentina Valentina Sáez Martínez ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Sofia Sofia Rutiz Marco,",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Bauti Baptista Rutiz Marco ()",
+     "n": true
+    }
+   ],
+   "actores": 19,
+   "novells": 14,
+   "duracion": 38,
+   "asistentes": 100,
+   "publicado": "2026-11-22",
+   "url": "https://www.fallas.com/va/teatre-faller-infantil-actor-mora-av-constitucio-presenta-una-nit-sota-les-estreles/"
+  },
+  {
+   "id": "teatre-faller-pintor-salvador-abril-peris-i-valero-presenta-lultim-nadal-a-casa-de-la-iaia",
+   "comision": "Pintor Salvador Abril-Peris i Valero",
+   "categoria": "Tercera",
+   "fecha": "2026-11-19",
+   "hora": "21:30",
+   "obra": "L’últim nadal a casa de la iaia",
+   "inedita": true,
+   "autor": "Blanca López San Andrés",
+   "direccion": "Blanca López San Andrés",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Milagros Rosa Elena Sánchez Pertegás",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Ricard Pere Sánchez Pertegás",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Baltasar Ramón Eugenio López Baixauli",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Vicent Jose Lino Rubert Mataix",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Claudia Sara Diaz Marco",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Amparo Desamparados Embuena Candela",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Iván Alejandro Valderrama Señalada",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Rubén Francisco Valderrama Señalada",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Fina Isabel Valderrama Señalada",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Ximo Enrique Soto Navarro",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Toni Pablo Cardós Marqués",
+     "n": false
+    }
+   ],
+   "actores": 11,
+   "novells": 0,
+   "duracion": 81,
+   "asistentes": 76,
+   "publicado": "2026-11-20",
+   "url": "https://www.fallas.com/va/teatre-faller-pintor-salvador-abril-peris-i-valero-presenta-lultim-nadal-a-casa-de-la-iaia/"
+  },
+  {
+   "id": "teatre-faller-periodista-gil-sumbiela-assutzena-presenta-aci-no-paga-ni-deu",
+   "comision": "Periodista Gil Sumbiela-Assutzena",
+   "categoria": "Segona",
+   "fecha": "2026-11-17",
+   "hora": "21:30",
+   "obra": "Ací no paga ni déu",
+   "inedita": false,
+   "autor": "Dario Fo",
+   "direccion": "Alejandro Carrilero Algaba",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Antònia Elena Espinosa López",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marga Estefania Diaz Solera",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Joan José Vicente Benet Valero",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Lluís David Benet Silla",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Policia i Mare Mª Dolores Aullana Latorre",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Guàrdia Civil Mario Yedra Navarro",
+     "n": false
+    }
+   ],
+   "actores": 6,
+   "novells": 1,
+   "duracion": 60,
+   "asistentes": 165,
+   "publicado": "2026-11-18",
+   "url": "https://www.fallas.com/va/teatre-faller-periodista-gil-sumbiela-assutzena-presenta-aci-no-paga-ni-deu/"
+  },
+  {
+   "id": "teatre-faller-na-jordana-presenta-estimada-i-tontissima-espanya",
+   "comision": "Na Jordana",
+   "categoria": "Primera",
+   "fecha": "2026-11-17",
+   "hora": "21:30",
+   "obra": "Estimada i tontíssima espanya",
+   "inedita": false,
+   "autor": null,
+   "direccion": "Jose Ricardo Saiz López",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Santa Teresa de Jesús Eva Atienza Asensi",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dalí Guillem Borrego Monforte",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Agustina d’Aragó Maria Albella Sala",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Hernán Cortés Salvador Guzmán Guasp",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Maïmodes Oliver Martínez Castelló",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dante Vicent Borrego Pitarch",
+     "n": false
+    }
+   ],
+   "actores": 6,
+   "novells": 1,
+   "duracion": 90,
+   "asistentes": 215,
+   "publicado": "2026-11-18",
+   "url": "https://www.fallas.com/va/teatre-faller-na-jordana-presenta-estimada-i-tontissima-espanya/"
+  },
+  {
+   "id": "teatre-faller-doctor-gil-i-morte-doctor-vila-barbera-presenta-la-dona-de-negre",
+   "comision": "Doctor Gil i Morte-Doctor Vila Barberà",
+   "categoria": "Primera",
+   "fecha": "2026-11-16",
+   "hora": "21:30",
+   "obra": "La dona de negre",
+   "inedita": false,
+   "autor": "Susan Hill",
+   "direccion": "Antonio Ribera Simó",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Artur Kipps Juan Vicente Ruiz Oliver",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Actor José Vicente Gay Rodrigo",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dama de negre Alicia Andrés Salguero",
+     "n": false
+    }
+   ],
+   "actores": 3,
+   "novells": 0,
+   "duracion": 95,
+   "asistentes": 92,
+   "publicado": "2026-11-17",
+   "url": "https://www.fallas.com/va/teatre-faller-doctor-gil-i-morte-doctor-vila-barbera-presenta-la-dona-de-negre/"
+  },
+  {
+   "id": "teatre-faller-jeronima-gales-litograf-pasqual-i-abad-presenta-apartament-en-venda",
+   "comision": "Jerònima Galés-Litògraf Pasqual i Abad",
+   "categoria": "Segona",
+   "fecha": "2026-11-16",
+   "hora": "21:30",
+   "obra": "Apartament en venda",
+   "inedita": false,
+   "autor": "Àngel Lucas Aleixandre",
+   "direccion": "Pablo Lázaro Hernando",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Martín David Lázaro Hernando",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dani Iván Palanca Tarrega",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Lucía Lucía Gorriz Torres",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Vicky Sandra Álvarez Monzó",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Sophie Lucía Cubillos Hernando",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marta Isabel Hernando Cebrián",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Santi Pablo Lázaro Hernando",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Javier David Lázaro Hernando",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Alicia Laura Martínez Diaz",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Edna Sandra Álvarez Monzó",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Carles Pablo Lázaro Hernando",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Paco/Lladre Carlos Ernesto Vera Garay",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Jenny Rebeca García Ponce",
+     "n": false
+    }
+   ],
+   "actores": 13,
+   "novells": 2,
+   "duracion": 66,
+   "asistentes": 180,
+   "publicado": "2026-11-17",
+   "url": "https://www.fallas.com/va/teatre-faller-jeronima-gales-litograf-pasqual-i-abad-presenta-apartament-en-venda/"
+  },
+  {
+   "id": "teatre-faller-cadis-denia-presenta-assajant-pero-no-massa",
+   "comision": "Cadis-Dénia",
+   "categoria": "Sainet",
+   "fecha": "2026-11-14",
+   "hora": "12:30",
+   "obra": "Assajant…..però no massa",
+   "inedita": true,
+   "autor": null,
+   "direccion": "Paqui Revert Asensi",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Paquito, director del cor Eduardo García Dutor",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Repartidor Eduardo Bertomeu Pérez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Rosa, soprano Alicia Chisbert Tomás",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Repartidor Adrián Hervás García",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Vicent, tenor Antonio Hervás García",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Glòria, soprano Marina Lozano Monzón",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Pep, tenor Jordi Sanchis Santisteban",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Neus, nova Incorporació Florència Lluna Bikic Dutor",
+     "n": false
+    }
+   ],
+   "actores": 8,
+   "novells": 2,
+   "duracion": 36,
+   "asistentes": 80,
+   "publicado": "2026-11-14",
+   "url": "https://www.fallas.com/va/teatre-faller-cadis-denia-presenta-assajant-pero-no-massa/"
+  },
+  {
+   "id": "teatre-faller-infantil-mestre-bellver-maria-ribera-presenta-el-poble-de-les-joguines-oblidats",
+   "comision": "Mestre Bellver-MariàRibera",
+   "categoria": "Infantil",
+   "fecha": "2026-11-14",
+   "hora": "10:30",
+   "obra": "El poble dels joguins oblidats",
+   "inedita": true,
+   "autor": "Patricia Castelló Sanjuán",
+   "direccion": "Patricia Castelló Sanjuán",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Pep Martín Horonato Castelló",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Clara Lola Monedero Suárez",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Empar Martina Monedero Suárez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marta Inés Martínez Transfiguració",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Emma Andrea Huerta Vinyes",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Nina De Les Nines Alba Honorat Castelló",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Carmen Sofia Puchades Pastor",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Bessona 2 Greta Gonzalvo Ábalos ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Bessona 1 Mireia Pia Castelló ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Conill Álvaro Pia Castelló ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Barbie Elena Lopez Alcina",
+     "n": true
+    }
+   ],
+   "actores": 11,
+   "novells": 7,
+   "duracion": 32,
+   "asistentes": 50,
+   "publicado": "2026-11-14",
+   "url": "https://www.fallas.com/va/teatre-faller-infantil-mestre-bellver-maria-ribera-presenta-el-poble-de-les-joguines-oblidats/"
+  },
+  {
+   "id": "teatre-faller-cadis-mossen-femenia-puerto-rico-presenta-temptacions",
+   "comision": "Cadis-Mossén Femenia-Puerto Rico",
+   "categoria": "Segona",
+   "fecha": "2026-11-11",
+   "hora": "21:30",
+   "obra": "Temptacions",
+   "inedita": false,
+   "autor": "Ximo Hernández",
+   "direccion": "Ángeles Hernández i Manuel López",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Temptació Carolina López González",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Eva Laura Soriano Cardona",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Rocío Laura Caballero Molina",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Infermera Purificació Almerich Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Glòria Laura Caballero Molina",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Mario Sergio Lopez Reig",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Nuria Laura Soriano Cardona",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Mercedes Thais Ruiz Tronchoni",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Julia Laura Soriano Cardona",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Tony Sergio López Reig",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Angoixes Laura Caballero Molina",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Anabel Thais Ruiz Tronchoni",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Pili Mar Godina Jaimez",
+     "n": false
+    }
+   ],
+   "actores": 13,
+   "novells": 5,
+   "duracion": 88,
+   "asistentes": 83,
+   "publicado": "2026-11-12",
+   "url": "https://www.fallas.com/va/teatre-faller-cadis-mossen-femenia-puerto-rico-presenta-temptacions/"
+  },
+  {
+   "id": "teatre-faller-cadis-denia-presenta-ricardo-3-0",
+   "comision": "Cadis-Dénia",
+   "categoria": "Segona",
+   "fecha": "2026-11-09",
+   "hora": "21:30",
+   "obra": "Ricardo 3.0",
+   "inedita": false,
+   "autor": "Enrique Chisbert Cuenca",
+   "direccion": "Natalia Dutor i Enrique Chisbert",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Ricardo Celia Sanchis Salcedo",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Gabriela Soto, jove activista Sofia Francés Sanchis",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Inés Serrano, filla del president Lía Dutor Carcelén,",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Carmen Robledo, veterana del partit Paula Roca Moreno",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Fernando Serrano, president Rafael Strauber Megías",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marta Aguilar, ministra cap de gabinet Jennifer Samper De la pau",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Tomás Barrera, cap d’estratègia i",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "comunicació Miguel Ramón Marín",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Elías Fuentes, empresari Rafael Molina Barbería",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Iñaki Medina, periodista afí Roberto noguera pasqual",
+     "n": true
+    }
+   ],
+   "actores": 10,
+   "novells": 2,
+   "duracion": null,
+   "asistentes": 143,
+   "publicado": "2026-11-10",
+   "url": "https://www.fallas.com/va/teatre-faller-cadis-denia-presenta-ricardo-3-0/"
   }
  ]
 }
