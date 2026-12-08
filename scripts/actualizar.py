@@ -18,9 +18,10 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DATA = RAIZ / "data.json"
-LISTADO = "https://fallas.com/va/category/cultura-va/"
+BASE = "https://www.fallas.com/va/"
+LISTADO = BASE + "category/cultura-va/"
 UA = "Mozilla/5.0 (compatible; TeatreFallerStats/1.0; +https://miguelmm13.github.io/teatre-faller/)"
-MAX_PAGINAS = 4
+MAX_PAGINAS = 12
 
 MESES = {"gener": 1, "febrer": 2, "març": 3, "marc": 3, "abril": 4, "maig": 5, "juny": 6, "juliol": 7,
          "agost": 8, "setembre": 9, "octubre": 10, "novembre": 11, "desembre": 12,
@@ -85,7 +86,7 @@ def lineas_de(html_txt):
 def enlaces_listado(html_txt):
     """Slugs de entradas en el listado, en orden de aparición y sin repetir."""
     vistos, out = set(), []
-    for m in re.finditer(r'href="https://fallas\.com/va/([^/"?#]+)/"', html_txt):
+    for m in re.finditer(r'href="(?:https?://(?:www\.)?fallas\.com)?/va/([^/"?#]+)/"', html_txt):
         slug = m.group(1)
         if NO_NOTICIA.match(slug) or slug in vistos:
             continue
@@ -236,7 +237,7 @@ def parsear(slug, html_txt):
         "duracion": numero(dur, 10, 240),
         "asistentes": numero(asis, 1, 3000),
         "publicado": fecha_publicacion(html_txt, L),
-        "url": f"https://fallas.com/va/{slug}/",
+        "url": f"{BASE}{slug}/",
     }
 
 
@@ -253,7 +254,8 @@ def actualizar():
     d = cargar()
     meta = d.setdefault("meta", {})
     ignoradas = list(dict.fromkeys(meta.get("ignoradas", [])))
-    conocidas = {o["id"] for o in d["obras"]} | set(ignoradas)
+    obras_ids = {o["id"] for o in d["obras"]}
+    conocidas = obras_ids | set(ignoradas)
     nuevas, revisadas, errores = [], 0, []
     for pag in range(1, MAX_PAGINAS + 1):
         url = LISTADO if pag == 1 else f"{LISTADO}page/{pag}/"
@@ -261,7 +263,7 @@ def actualizar():
         candidatas = [s for s in slugs if s not in conocidas]
         for slug in candidatas:
             try:
-                obra = parsear(slug, get(f"https://fallas.com/va/{slug}/"))
+                obra = parsear(slug, get(f"{BASE}{slug}/"))
             except Exception as e:  # noqa: BLE001
                 errores.append(f"{slug}: {e}")
                 continue
@@ -272,8 +274,9 @@ def actualizar():
                 ignoradas.append(slug)
             conocidas.add(slug)
             time.sleep(1.5)
-        # si en esta página ya había entradas conocidas, no hace falta seguir hacia atrás
-        if len(candidatas) < len(slugs):
+        # se para al llegar a una página que ya contiene una obra guardada (las noticias de la
+        # columna lateral se repiten en todas las páginas, así que no sirven para decidir)
+        if any(s in obras_ids for s in slugs) or not slugs:
             break
     d["obras"].extend(nuevas)
     meta["ignoradas"] = ignoradas
