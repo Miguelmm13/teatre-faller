@@ -1,6 +1,6 @@
 {
  "meta": {
-  "ultimaRevision": "2026-12-08T11:51:07Z",
+  "ultimaRevision": "2026-12-09T22:28:21Z",
   "ignoradas": [
    "bases-concurse-de-presentacions",
    "ninots-indultats-infantils",
@@ -58,7 +58,8 @@
    "teatre-faller-cadis-els-centelles-presenta-bresol",
    "beatriz-i-la-seua-cort-dhonor-disfruten-de-nou-del-teatre-faller",
    "tercera-jornada-de-la-xxix-edicio-de-balls-al-carrer",
-   "segona-jornada-de-la-xxix-edicio-de-balls-al-carrer"
+   "segona-jornada-de-la-xxix-edicio-de-balls-al-carrer",
+   "premis-del-concurs-de-postals-nadalenques"
   ]
  },
  "obras": [
@@ -3424,6 +3425,188 @@
    "asistentes": 143,
    "publicado": "2026-11-10",
    "url": "https://www.fallas.com/va/teatre-faller-cadis-denia-presenta-ricardo-3-0/"
+  },
+  {
+   "id": "teatre-faller-infantil-arxiduc-carles-music-gomis-presenta-la-nit-de-les-animes",
+   "comision": "Arxiduc Carles-Músic Gomis",
+   "categoria": "Infantil",
+   "fecha": "2026-12-05",
+   "hora": "12:30",
+   "obra": "La nit de les ànimes",
+   "inedita": true,
+   "autor": "Rafael Soler Sherpa",
+   "direccion": "Eduardo Navarro i Vicente J García",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Maria Maria García García",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dimonieta Xicoteta Minerva Sánchez Martínez ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Butoni Julián Sánchez Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Fada Claudia Roda Giménez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Bruixa Nova Marina Álvarez I Navarro",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Bruixa Nova Xicoteta Lucía Roda Giménez ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Dona Del Sac Julia Roda Giménez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Donyet Manel Álvarez I Navarro ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Donyeta Leire Esquerre Epila",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dracuàngela Ángela Pérez Palmero",
+     "n": false
+    }
+   ],
+   "actores": 10,
+   "novells": 3,
+   "duracion": 47,
+   "asistentes": 98,
+   "publicado": "2026-12-05",
+   "url": "https://www.fallas.com/va/teatre-faller-infantil-arxiduc-carles-music-gomis-presenta-la-nit-de-les-animes/"
+  },
+  {
+   "id": "teatre-faller-infantil-duc-de-gaeta-la-pobla-de-farnals-presenta-al-limit",
+   "comision": "Duc de Gaeta-La Pobla de Farnals",
+   "categoria": "Infantil",
+   "fecha": "2026-11-28",
+   "hora": "10:30",
+   "obra": "Al límit",
+   "inedita": true,
+   "autor": "Andrea Mir Olba i Irene Mir Olba",
+   "direccion": "Andrea Mir Olba i Irene Mir Olba",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Sofia Sofia Alamar Escala",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Sonia Sofia Barrios García",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Silvia Silvia Barrios García",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Sara Sara Contell Tiburcio",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Gemma Gemma Flores Zaragozá",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Joan Joan García Úbeda",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Aitana Aitana Julià Ojeda",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Agueda Sofia Llibrer Portela",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Laura Sara Marín Sánchez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Alexa Alexa Rodríguez Serrano",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Vera Vera Van Kruchten Oliva",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Enrique Enrique Vela Esquerre",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Altea Altea Perea Salom",
+     "n": true
+    }
+   ],
+   "actores": 13,
+   "novells": 3,
+   "duracion": 48,
+   "asistentes": 85,
+   "publicado": "2026-12-05",
+   "url": "https://www.fallas.com/va/teatre-faller-infantil-duc-de-gaeta-la-pobla-de-farnals-presenta-al-limit/"
+  },
+  {
+   "id": "teatre-faller-barri-sant-isidre-presenta-tot-el-que-vindra",
+   "comision": "Barri Sant Isidre",
+   "categoria": "Primera",
+   "fecha": "2026-12-04",
+   "hora": "21:30",
+   "obra": "Tot el que vindrà",
+   "inedita": false,
+   "autor": "Toni González Ponts",
+   "direccion": "Toni González Ponts",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Ella Mayte Díaz Huertas",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Ell Raül Cámara Muñoz",
+     "n": false
+    }
+   ],
+   "actores": 2,
+   "novells": 0,
+   "duracion": 92,
+   "asistentes": 128,
+   "publicado": "2026-12-05",
+   "url": "https://www.fallas.com/va/teatre-faller-barri-sant-isidre-presenta-tot-el-que-vindra/"
   }
  ]
 }
