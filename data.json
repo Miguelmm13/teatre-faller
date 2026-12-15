@@ -1,6 +1,6 @@
 {
  "meta": {
-  "ultimaRevision": "2026-12-13T22:52:14Z",
+  "ultimaRevision": "2026-12-15T03:40:51Z",
   "ignoradas": [
    "bases-concurse-de-presentacions",
    "ninots-indultats-infantils",
@@ -65,7 +65,11 @@
    "beatriz-i-julia-visiten-el-quarter-general-terrestre-dalta-disponibilitat",
    "beatriz-i-julia-visiten-la-delegacio-del-govern-de-la-cv",
    "la-fmv-i-la-seua-ch-han-assistit-a-la-cloenda-de-trames-didentitat",
-   "monestir-de-poblet-aparicio-albinana-guanya-la-final-de-grup-a-de-playbacks"
+   "monestir-de-poblet-aparicio-albinana-guanya-la-final-de-grup-a-de-playbacks",
+   "dr-maranon-mestre-palau-exalta-les-seues-falleres-majors",
+   "la-falla-placa-pere-maria-orts-celebra-el-50e-aniversari",
+   "les-comissions-falleres-arrepleguen-els-premis-del-li-concurso-de-betlems-2",
+   "algiros-exposa-els-esbossos-de-les-seues-falles-2027"
   ]
  },
  "obras": [
@@ -3613,6 +3617,573 @@
    "asistentes": 128,
    "publicado": "2026-12-05",
    "url": "https://www.fallas.com/va/teatre-faller-barri-sant-isidre-presenta-tot-el-que-vindra/"
+  },
+  {
+   "id": "teatre-faller-sagunt-sant-antoni-pare-urbano-presenta-lencis-de-lescenari",
+   "comision": "Sagunt-Sant Antoni-Pare Urbano",
+   "categoria": "Tercera",
+   "fecha": "2026-12-09",
+   "hora": "21:30",
+   "obra": "L’ encis de l’escenari",
+   "inedita": true,
+   "autor": "José Antonio Milián López",
+   "direccion": "Mª Luisa Milián López y Jose Miguel Gil Sánchez",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Pau Richard Chihaia",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Jaume Josep Gil Bon",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Olivia Aida Fenollosa Arguedas",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Eva Marta Stel Gil Lloria",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Carla Nerea Real Milián",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Paula Marta Goda López",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Candela Begoña Sala Alcocer",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Alicia Valeria Fernández Sala",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Blanca Mª Luisa López Gamon",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Pepín J.Miguel Gil Sánchez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Sara Carla Hernández Montero",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Victor Marcos Goda López",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Toni Pedro Hernández Montero",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Paco Àngel Vicente Estévez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "David Àngel Carmona Martí",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Jordi Alejandro Calleja De La Fuente",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Falleres Valeria Gil Bon",
+     "n": true
+    }
+   ],
+   "actores": 17,
+   "novells": 3,
+   "duracion": 63,
+   "asistentes": 270,
+   "publicado": "2026-12-10",
+   "url": "https://www.fallas.com/va/teatre-faller-sagunt-sant-antoni-pare-urbano-presenta-lencis-de-lescenari/"
+  },
+  {
+   "id": "teatre-faller-cadis-mossen-femenia-puerto-rico-presenta-a-mitges",
+   "comision": "Cadis-Mossen Femenia-Puerto Rico",
+   "categoria": "Primera",
+   "fecha": "2026-12-09",
+   "hora": "21:30",
+   "obra": "A mitges",
+   "inedita": false,
+   "autor": null,
+   "direccion": "Manuel López",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Carla Ángeles Hernández Gràcia",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Joan Joaquín Hernández Marín",
+     "n": false
+    }
+   ],
+   "actores": 2,
+   "novells": 0,
+   "duracion": 90,
+   "asistentes": 86,
+   "publicado": "2026-12-10",
+   "url": "https://www.fallas.com/va/teatre-faller-cadis-mossen-femenia-puerto-rico-presenta-a-mitges/"
+  },
+  {
+   "id": "teatre-faller-ferros-joan-baptista-perales-presenta-boeing-boeing",
+   "comision": "Ferros-Joan Baptista Perales",
+   "categoria": "Segona",
+   "fecha": "2026-12-08",
+   "hora": "21:30",
+   "obra": "Boeing, boeing",
+   "inedita": false,
+   "autor": "Marc Camoletti",
+   "direccion": "Inma López Gámez",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Bernat Ricardo Hernández Aroques",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Robert Iker Martorell Chamizo",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Conquilla Mª Carmen Espallargas Elvias",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Monica Belén Chamizo García",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Maria Ana Maria Camps Monforte",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Marlene Lucía Domínguez Gambez",
+     "n": false
+    }
+   ],
+   "actores": 6,
+   "novells": 0,
+   "duracion": 95,
+   "asistentes": 220,
+   "publicado": "2026-12-09",
+   "url": "https://www.fallas.com/va/teatre-faller-ferros-joan-baptista-perales-presenta-boeing-boeing/"
+  },
+  {
+   "id": "teatre-faller-infantil-pintor-salvador-abril-peris-i-valero-presenta-missio-terra-extraterrestres-en-practiques",
+   "comision": "Pintor Salvador Abril-Peris i Valero",
+   "categoria": "Infantil",
+   "fecha": null,
+   "hora": "10:30",
+   "obra": "Missió terra: extraterrestres en pràctiques",
+   "inedita": true,
+   "autor": "Blanca López San Andrés",
+   "direccion": "Desampa Embuena Candela y Marta López San Andrés",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Zog Caterina Coloma Moreno",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Lila Paula Guillem Montalbán",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Blip Daniela Cruz Embuena ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Laia María Pineda Romero",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Professora Terra Valeria García Beltrán",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Iaia Lola Gala Morales Martínez ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Capitana Vexa Claudia Guillem Montalbán ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Agent Espacial 1 Laura García Beltrán ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Agent Espacial 2 Elena Peset Bauset ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Enzo Enzo Lerma Diaz ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Pablo Pablo Redondo Grau",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Comandant Zyra Ainara Lerma Diaz ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Secretària Galàctica Adriana Peset Bauset ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Kora Aitana Pérez Guerrero ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Nixa Valeria Vergara Cuenca ()",
+     "n": true
+    }
+   ],
+   "actores": 15,
+   "novells": 15,
+   "duracion": 32,
+   "asistentes": 93,
+   "publicado": "2026-12-08",
+   "url": "https://www.fallas.com/va/teatre-faller-infantil-pintor-salvador-abril-peris-i-valero-presenta-missio-terra-extraterrestres-en-practiques/"
+  },
+  {
+   "id": "teatre-faller-infantil-quart-extramurs-velazquez-presenta-la-senda-dels-desitjos",
+   "comision": "Quart Extramurs-Velázquez",
+   "categoria": "Infantil",
+   "fecha": "2026-12-08",
+   "hora": "16:00",
+   "obra": "La senda dels desitjos",
+   "inedita": true,
+   "autor": "Alicia Ríos Del Valle",
+   "direccion": "Lola Carrascosa Gómez",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Trobadora Lola Ull Carrascosa",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Quokka Erick Gómez Ortiz",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Flor Clara González Múrcia",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Lisa Adriana Salvador Moreno",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Perla Marina De la Vall Frechina",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Tuli Bruno Vidal Marí-Muntanya",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Esme Emma González Múrcia",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Alvi Luka Sandoval Saiz ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Protectora del Bosc Marta Salvador Moreno",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Fadeta 2 Adriana Tejero Bonafont",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Fadeta 1 Noa Gómez Ortiz",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Savia De Les Paraules Valèria Segons Palos",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Saviet Vera Borràs De Lamo",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Quosina Vera Borràs De Lamo",
+     "n": false
+    }
+   ],
+   "actores": 14,
+   "novells": 3,
+   "duracion": 45,
+   "asistentes": 157,
+   "publicado": "2026-12-08",
+   "url": "https://www.fallas.com/va/teatre-faller-infantil-quart-extramurs-velazquez-presenta-la-senda-dels-desitjos/"
+  },
+  {
+   "id": "teatre-faller-arquebisbe-olaechea-sant-marcel%c2%b7li-presenta-de-miguel-a-mihura",
+   "comision": "Arquebisbe Olaechea-Sat Marcel·lí",
+   "categoria": "Primera",
+   "fecha": "2026-12-07",
+   "hora": "21:30",
+   "obra": "De miguel a mihura",
+   "inedita": false,
+   "autor": "Adrián Perea",
+   "direccion": "Atienza Mora",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Miguel i Mihura Kike Navarro Atienza",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Productor/Jerònim/Alady",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "/Luis i Dramaturg Iker Pascual Vinat",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Pare/Arniches/Muñoz Seca/",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Buby i Gustavo Eloy Giménez Dels Galanes Castelló",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Julita/Donya Rosari I Blanca Nuria Zorrilla Gonzalez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Mare/Encarnita/Erika/La De La Roja/",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Dionísia/Conchita i Sherezade Eva Cuesta Gadea",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Orfília i Neboda Immaculada Gadea Sendra",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Hilda/Recepcionista/Gloria Ilenia Ortíz Palomero",
+     "n": false
+    }
+   ],
+   "actores": 10,
+   "novells": 0,
+   "duracion": 122,
+   "asistentes": 275,
+   "publicado": "2026-12-08",
+   "url": "https://www.fallas.com/va/teatre-faller-arquebisbe-olaechea-sant-marcel%c2%b7li-presenta-de-miguel-a-mihura/"
+  },
+  {
+   "id": "teatre-faller-josep-soto-mico-sindic-mocholi-presenta-el-metodo-gronholm",
+   "comision": "Josep Soto Micó-Síndic Mocholí",
+   "categoria": "Segona",
+   "fecha": "2026-12-07",
+   "hora": "21:30",
+   "obra": "El mètodo grönholm",
+   "inedita": false,
+   "autor": "Jordi Galcerán",
+   "direccion": "Margarita Romero Lleó",
+   "reparto": [
+    {
+     "p": "",
+     "a": "Ferran Salvador Puchades Martínez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Enric Jose Ridaura Linares",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Mercè Natalia Puchades Gregorio",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Carles Bryan Palao Martínez",
+     "n": false
+    }
+   ],
+   "actores": 4,
+   "novells": 0,
+   "duracion": 112,
+   "asistentes": 182,
+   "publicado": "2026-12-08",
+   "url": "https://www.fallas.com/va/teatre-faller-josep-soto-mico-sindic-mocholi-presenta-el-metodo-gronholm/"
+  },
+  {
+   "id": "teatre-faller-infantil-fra-j-rodriguez-pintor-cortina-presenta-encantalia",
+   "comision": "Fra J. Rodríguez-Pintor Cortina",
+   "categoria": "Infantil",
+   "fecha": "2026-12-05",
+   "hora": "12:30",
+   "obra": "Encantalia",
+   "inedita": true,
+   "autor": "Carla Ferrús Bayarri",
+   "direccion": null,
+   "reparto": [
+    {
+     "p": "",
+     "a": "Campaneta Alyssa Álvarez Castell",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Alcalde Conill Antoni Cebrián Bernabé",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Xiqueta Perduda 1 Celia Iglesias Quesada ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Fauna Claudia Coscollá Caballero",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Genia Elena Macías Mena",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Alegria/Tristesa Elena Olmos Añó",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Pepito Guillermo Ferrando Fas",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Gus Gus Irene Olmos Añó",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Barreta Lluna Roselló González",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Vanellope Maya Cantó Lozano",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Flora Nerea Palmero Saez",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Lia Sofia Hernandez Tolls",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Jack Sofia Esglésies Quesada",
+     "n": false
+    },
+    {
+     "p": "",
+     "a": "Xiqueta Perduda 2 Vera Diaz Diaz ()",
+     "n": true
+    },
+    {
+     "p": "",
+     "a": "Primavera Vera Forner Expósito",
+     "n": true
+    }
+   ],
+   "actores": 15,
+   "novells": 4,
+   "duracion": 44,
+   "asistentes": 133,
+   "publicado": "2026-12-05",
+   "url": "https://www.fallas.com/va/teatre-faller-infantil-fra-j-rodriguez-pintor-cortina-presenta-encantalia/"
   }
  ]
 }
